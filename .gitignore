@@ -1,0 +1,15 @@
+.venv-win/
+.venv/
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.spec.bak
+LofiReactor.settings.json
+LofiReactor.error.log
+*.wav
+*.wav.json
+docs/screenshots/app_crop.png
+docs/screenshots/app_left.png
+*.log
+docs/STATUS.md
